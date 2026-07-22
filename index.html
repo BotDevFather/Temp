@@ -3,61 +3,206 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>BotDevFather - Website Under Maintenance</title>
-
-<meta name="description" content="BotDevFather is currently undergoing maintenance. Join our official Telegram channel for updates, announcements, and support.">
-
-<meta name="robots" content="index,follow">
-
-<link rel="canonical" href="https://keyspanel.shop/">
-
-<meta http-equiv="refresh" content="8;url=https://t.me/KeyPanel">
-
+<title>Coming Soon</title>
 <style>
-body{
-font-family:Arial,sans-serif;
-background:#0f172a;
-color:#fff;
-display:flex;
-justify-content:center;
-align-items:center;
-height:100vh;
-margin:0;
-text-align:center;
-}
-.card{
-max-width:650px;
-padding:40px;
-background:#1e293b;
-border-radius:15px;
-}
-a{
-color:#38bdf8;
-font-weight:bold;
-}
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    min-height: 100vh;
+    background: #000;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    overflow: hidden;
+    position: relative;
+  }
+
+  /* Animated gradient streak background (replaces the three.js scene) */
+  .bg-glow {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    background:
+      radial-gradient(ellipse 900px 300px at 20% 60%, rgba(255, 60, 30, 0.35), transparent 60%),
+      radial-gradient(ellipse 900px 300px at 80% 40%, rgba(160, 30, 200, 0.35), transparent 60%);
+    filter: blur(40px);
+    animation: drift 8s ease-in-out infinite alternate;
+  }
+
+  @keyframes drift {
+    0%   { transform: translate(0, 0) scale(1); opacity: 0.85; }
+    100% { transform: translate(3%, -2%) scale(1.05); opacity: 1; }
+  }
+
+  main {
+    position: relative;
+    z-index: 10;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+  }
+
+  .card {
+    position: relative;
+    width: 100%;
+    max-width: 420px;
+    backdrop-filter: blur(24px);
+    background: rgba(0, 0, 0, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 24px;
+    padding: 32px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.6);
+  }
+
+  .card::before {
+    content: "";
+    position: absolute;
+    inset: -4px;
+    z-index: -1;
+    border-radius: 28px;
+    background: linear-gradient(90deg, rgba(239,68,68,0.15), rgba(147,51,234,0.15));
+    filter: blur(20px);
+  }
+
+  h1 {
+    font-size: 2rem;
+    font-weight: 300;
+    color: #fff;
+    text-align: center;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+  }
+
+  p.subtitle {
+    color: rgba(255,255,255,0.7);
+    text-align: center;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: 28px;
+  }
+
+  .telegram-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    height: 52px;
+    background: #0088cc;
+    color: #fff;
+    font-weight: 500;
+    font-size: 1rem;
+    border: none;
+    border-radius: 12px;
+    text-decoration: none;
+    transition: all 0.25s ease;
+    margin-bottom: 24px;
+  }
+
+  .telegram-btn:hover {
+    background: #0099e0;
+    box-shadow: 0 10px 25px -5px rgba(0,136,204,0.4);
+    transform: translateY(-1px);
+  }
+
+  .telegram-btn svg { width: 22px; height: 22px; flex-shrink: 0; }
+
+  .countdown {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    text-align: center;
+  }
+
+  .countdown .unit { min-width: 48px; }
+
+  .countdown .num {
+    font-size: 1.6rem;
+    font-weight: 300;
+    color: #fff;
+  }
+
+  .countdown .label {
+    font-size: 0.65rem;
+    color: rgba(255,255,255,0.6);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 2px;
+  }
+
+  .divider {
+    color: rgba(255,255,255,0.3);
+    font-size: 1.2rem;
+  }
+
+  .footer-note {
+    text-align: center;
+    color: rgba(255,255,255,0.4);
+    font-size: 0.75rem;
+    margin-top: 24px;
+  }
 </style>
 </head>
-
 <body>
-<div class="card">
-<h1>🚧 Website Under Maintenance</h1>
 
-<p>
-We are upgrading our services to provide a better experience.
-</p>
+<div class="bg-glow"></div>
 
-<p>
-You'll be redirected to our official Telegram channel in a few seconds.
-</p>
+<main>
+  <div class="card">
+    <h1>Coming Soon</h1>
+    <p class="subtitle">
+      We're building something new. Join our Telegram channel to get updates
+      and be the first to know when we launch.
+    </p>
 
-<p>
-<a href="https://t.me/KeyPanel">
-Join our Telegram
-</a>
-</p>
+    <!-- Replace href with your real Telegram channel link -->
+    <a class="telegram-btn" href="https://t.me/your_channel" target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 24 24" fill="currentColor">
+        <path d="M9.99 15.29L9.79 18.42c.35 0 .5-.15.68-.33l1.64-1.56 3.4 2.5c.62.35 1.07.16 1.24-.57l2.25-10.6c.22-1 -.36-1.39-1-.15L4.5 10.6c-.98.38-.97.93-.17 1.18l3.75 1.17 8.7-5.5c.41-.27.78-.12.48.15l-7.27 6.69z"/>
+      </svg>
+      Join our Telegram
+    </a>
 
-<p>Thank you for your patience ❤️</p>
-</div>
+    <div class="countdown" id="countdown">
+      <div class="unit"><div class="num" id="days">--</div><div class="label">days</div></div>
+      <div class="divider">|</div>
+      <div class="unit"><div class="num" id="hours">--</div><div class="label">hours</div></div>
+      <div class="divider">|</div>
+      <div class="unit"><div class="num" id="minutes">--</div><div class="label">minutes</div></div>
+      <div class="divider">|</div>
+      <div class="unit"><div class="num" id="seconds">--</div><div class="label">seconds</div></div>
+    </div>
+
+    <p class="footer-note">Launching soon</p>
+  </div>
+</main>
+
+<script>
+  // Set your real launch date/time here (local time of the visitor)
+  const LAUNCH_DATE = new Date(2026, 7, 22, 0, 0, 0); // August 22, 2026
+  LAUNCH_DATE.setDate(LAUNCH_DATE.getDate() + 225); // default: 225 days from now
+
+  function updateCountdown() {
+    const now = new Date();
+    let diff = LAUNCH_DATE - now;
+
+    if (diff < 0) diff = 0;
+
+    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+    const minutes = Math.floor((diff / (1000 * 60)) % 60);
+    const seconds = Math.floor((diff / 1000) % 60);
+
+    document.getElementById("days").textContent = days;
+    document.getElementById("hours").textContent = hours;
+    document.getElementById("minutes").textContent = minutes;
+    document.getElementById("seconds").textContent = seconds;
+  }
+
+  updateCountdown();
+  setInterval(updateCountdown, 1000);
+</script>
+
 </body>
 </html>
